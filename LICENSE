@@ -1,0 +1,19 @@
+PROPRIETARY SOFTWARE LICENSE — VIDSCRIPT
+
+Copyright (c) 2026 Yahya Bouzekri (VidScript). All Rights Reserved.
+
+1. OWNERSHIP & INTELLECTUAL PROPERTY
+VidScript, including its source code, compiled binaries, domain-specific language specification (.vscr), rendering engine architecture, documentation, trademarks, and associated assets (collectively, the "Software"), is the exclusive intellectual property of Yahya Bouzekri.
+
+2. LIMITED EVALUATION GRANT
+Permission is hereby granted to view and download the publicly distributed documentation, specification files, and compiled evaluation binaries solely for personal evaluation, educational testing, and non-commercial review of the Software.
+
+3. STRICT RESTRICTIONS
+Unless explicitly authorized in writing by the copyright holder, you may NOT:
+- Copy, modify, adapt, translate, or create derivative works based on the Software or the .vscr specification.
+- Reverse engineer, decompile, disassemble, or attempt to extract the underlying source code or algorithms from any compiled binaries.
+- Redistribute, sublicense, rent, lease, sell, or host the Software as a commercial service or third-party API.
+- Remove or alter any copyright notices, branding, or proprietary markings.
+
+4. DISCLAIMER OF WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR OR COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
